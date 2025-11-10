@@ -1,0 +1,62 @@
+# 🔒 ARCHIVOS SENSIBLES - NO SUBIR A GITHUB
+config.json
+*.log
+logs/
+temp/
+
+# 🔑 Claves y credenciales
+api_keys.txt
+credentials.json
+secrets/
+
+# 🐍 Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 🔧 Entornos virtuales
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 💻 Sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 🔧 IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 📊 Datos de prueba
+test_data/
+captured_data/
+sensitive_data_test.txt
